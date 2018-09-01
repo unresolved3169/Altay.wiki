@@ -1,2 +1,5 @@
-# TODO-LIST:
 - BrewingStand
+- Weather implement
+- Portal generating
+- Better normal world generator
+- Implement shaped banner recipes
