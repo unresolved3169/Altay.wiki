@@ -10,3 +10,4 @@ Download Altay.phar from Offical Jenkins Server [Download](https://altay.minehub
 
 ***
 Put the start script in the same folder [start.sh](https://raw.githubusercontent.com/TuranicTeam/Altay/master/start.sh)
+And run it with. `./start.sh`
