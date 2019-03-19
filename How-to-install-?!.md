@@ -6,7 +6,7 @@ Download or Compile yourself a PHP Binary for Altay [Download](https://jenkins.p
 Unzip the previous downloaded binary -> `tar -xf PHP_Linux-x86.tar.gz`
 
 ***
-Download Altay.phar from Offical Jenkins Server [Download](https://altay.minehub.de/job/Altay/lastSuccessfulBuild/artifact/plugins/Altay/Altay_v4.0.0.phar)
+Download Altay.phar from Offical Jenkins Server [Download](https://altay.minehub.de/job/Altay/lastSuccessfulBuild/artifact/plugins/Altay/Altay_v3.6.5.phar)
 
 ***
 Put the start script in the same folder [start.sh](https://raw.githubusercontent.com/TuranicTeam/Altay/master/start.sh)
